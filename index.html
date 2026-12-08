@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>将校花灌成泡芙_校园甜文短剧_青春甜宠故事</title>
+<meta name="description" content="将校花灌成泡芙，是「泡芙剧场」出品的校园青春甜宠短剧专题，讲述校花与甜点社的温暖故事，收录剧情解析、角色介绍与幕后花絮。">
+<meta name="keywords" content="将校花灌成泡芙,校园甜文短剧,青春甜宠故事">
+<meta name="theme-color" content="#3b4a8c">
+<link rel="canonical" href="https://example.com/paofu-drama">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TVSeries",
+  "name": "将校花灌成泡芙",
+  "alternateName": "Campus Cream Puff",
+  "description": "校园青春甜宠短剧，讲述校花与甜点社共同成长的故事。",
+  "genre": ["青春", "甜宠", "校园"],
+  "inLanguage": "zh-CN",
+  "author": {
+    "@type": "Organization",
+    "name": "泡芙剧场"
+  },
+  "datePublished": "2026-03-18",
+  "numberOfEpisodes": 24
+}
+</script>
+<style>
+:root{
+  --brand:#3b4a8c;
+  --brand-2:#5f74c9;
+  --accent:#e88aa8;
+  --accent-2:#f6c9d6;
+  --ink:#1f2437;
+  --ink-2:#4b5268;
+  --bg:#f6f5fb;
+  --card:#ffffff;
+  --line:#dfe2ef;
+  --ok:#2f9e6f;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(59,74,140,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1160px;margin:0 auto;
+  padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.main-nav{margin-left:auto;}
+.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;
+  flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-2);color:var(--brand);text-decoration:none;}
+.menu-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;
+  border:none;border-radius:10px;padding:.5rem .8rem;font-size:.95rem;
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#3b4a8c 0%,#5f74c9 55%,#8f9fe0 100%);
+  color:#fff;padding:3.2rem 1.1rem 3.6rem;
+}
+.hero-inner{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.7rem);
+  line-height:1.3;margin:.4rem 0 .8rem;letter-spacing:1px;
+}
+.hero .kicker{
+  display:inline-block;background:rgba(255,255,255,.18);
+  padding:.25rem .8rem;border-radius:999px;font-size:.85rem;letter-spacing:2px;
+}
+.hero p{color:#eef0fa;font-size:1.02rem;max-width:38rem;margin:0 0 1.2rem;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border-radius:12px;padding:.65rem 1.3rem;
+  border:1px solid transparent;font-size:.98rem;font-weight:600;
+  transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#3a1125;}
+.btn-primary:hover{background:#f3a2ba;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(232,138,168,.4);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px);}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:0 20px 44px rgba(15,22,55,.35);
+  border:4px solid rgba(255,255,255,.25);
+}
+
+/* layout */
+.container{max-width:1160px;margin:0 auto;padding:0 1.1rem;}
+section{padding:3rem 0;}
+.section-head{max-width:56rem;margin-bottom:1.6rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem;color:var(--brand);
+  position:relative;padding-left:.85rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;width:6px;height:1.1em;
+  border-radius:4px;background:var(--accent);
+}
+.section-head p{margin:0;color:var(--ink-2);}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+  transition:transform .22s ease, box-shadow .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(59,74,140,.16);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1rem 1.1rem 1.2rem;flex:1;display:flex;flex-direction:column;}
+.card-body h3{margin:.1rem 0 .45rem;font-size:1.08rem;color:var(--ink);}
+.card-body p{margin:0 0 .8rem;color:var(--ink-2);font-size:.94rem;flex:1;}
+.tag{
+  display:inline-block;background:var(--accent-2);color:#7b2c4a;
+  border-radius:999px;padding:.1rem .65rem;font-size:.76rem;font-weight:600;margin-right:.35rem;
+}
+.card-meta{display:flex;align-items:center;gap:.6rem;margin-top:.6rem;font-size:.85rem;color:var(--ink-2);}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center;}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.35rem .95rem;font-size:.9rem;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .3rem .3rem 1rem;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;width:11rem;font-size:.9rem;color:var(--ink);
+}
+.search-box button{
+  background:var(--brand);color:#fff;border:none;border-radius:999px;
+  padding:.35rem .85rem;font-size:.85rem;
+}
+.empty-tip{color:var(--ink-2);font-size:.95rem;padding:.6rem 0;display:none;}
+
+/* article blocks */
+.text-block p{margin:0 0 1rem;color:var(--ink-2);}
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;}
+.quote{
+  border-left:4px solid var(--accent);background:#fff;
+  border-radius:0 var(--radius) var(--radius) 0;
+  padding:1rem 1.3rem;color:var(--ink-2);font-size:.98rem;
+  box-shadow:var(--shadow);
+}
+figure{margin:0;}
+figure img{border-radius:var(--radius);}
+figcaption{font-size:.84rem;color:var(--ink-2);margin-top:.5rem;text-align:center;}
+
+/* characters */
+.person{
+  display:flex;gap:.9rem;align-items:flex-start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);
+}
+.person img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;}
+.person h4{margin:0 0 .25rem;font-size:1rem;color:var(--brand);}
+.person p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;
+  padding:.9rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .ind{transition:transform .2s ease;color:var(--accent);font-weight:700;}
+.faq-item.open .faq-q .ind{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--ink-2);font-size:.95rem;
+}
+.faq-item.open .faq-a{padding-bottom:1rem;}
+
+/* interactions bar */
+.engage{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+.eng-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;color:var(--ink-2);
+  transition:all .18s ease;
+}
+.eng-btn:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px);}
+.eng-btn.on{background:var(--accent-2);border-color:var(--accent);color:#7b2c4a;font-weight:600;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.92rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(59,74,140,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);}
+
+/* footer */
+.site-footer{
+  background:#242a44;color:#c9cee6;padding:2.6rem 1.1rem 1.6rem;margin-top:1rem;
+}
+.footer-inner{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p,.site-footer li{font-size:.9rem;line-height:1.9;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer a{color:#c9cee6;}
+.site-footer a:hover{color:#fff;}
+.copyright{
+  max-width:1160px;margin:2rem auto 0;padding-top:1.2rem;
+  border-top:1px solid rgba(255,255,255,.12);
+  font-size:.82rem;color:#98a0c2;text-align:center;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block;}
+  .main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:0 12px 20px rgba(31,36,55,.08);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.6rem .5rem;}
+  .hero{padding:2.2rem 1rem 2.6rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .footer-inner{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top">泡芙<span>剧场</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">剧集简介</a></li>
+        <li><a href="#story">剧情看点</a></li>
+        <li><a href="#chars">人物档案</a></li>
+        <li><a href="#episodes">分集速览</a></li>
+        <li><a href="#behind">幕后花絮</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="kicker">校园青春甜宠</span>
+        <h1 id="heroTitle">将校花灌成泡芙</h1>
+        <p>一部讲述校园甜点社与校花之间温柔日常的青春短剧。甜而不腻的成长线、轻盈明快的生活感，让“将校花灌成泡芙”成为本季被反复讨论的治愈系作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#episodes">查看分集速览</a>
+          <a class="btn btn-ghost" href="#behind">了解幕后故事</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=70" alt="将校花灌成泡芙剧中的奶油泡芙甜点特写" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="intro" class="container">
+    <div class="section-head">
+      <h2>剧集简介：一份甜点里的青春温度</h2>
+      <p>从一间旧烘焙教室出发，将校花灌成泡芙把校园日常写成一段轻盈的成长故事。</p>
+    </div>
+    <div class="split">
+      <div class="text-block">
+        <p>《将校花灌成泡芙》以校园甜点社为舞台，把镜头交给一群热爱烘焙的年轻人。故事的起点并不宏大：一间被闲置的旧教室、一台老式烤箱、几袋快要过期的面粉。可正是这些朴素的物件，让校花与甜点社成员在一次次失败的尝试中慢慢靠近，把彼此的别扭与善意一起揉进面团里。</p>
+        <p>剧名中的“泡芙”并非单纯的食物隐喻，它指向的是一种被托住的感觉——外壳酥脆、内里柔软，中间需要耐心地注入奶油。创作者用这种层次感去对应角色的心境：外表光鲜的人也有脆弱，性格疏离的人也会被温度融化。将校花灌成泡芙在表达上克制而温柔，没有刻意拔高的戏剧冲突，更多是日常里的细小转折。</p>
+        <p>作为一部校园青春甜宠故事，它在节奏上选择了慢火。每一集围绕一个甜点主题展开，从舒芙蕾到可露丽，从奶油卷到泡芙，食物成为推动叙事的线索。观众在跟随角色做甜点的过程中，也逐渐看清他们各自的家庭背景与梦想选择。这种叙事方式让“将校花灌成泡芙”不只是一个轻松的甜文短剧，也成为一部关于自我确认的校园故事。</p>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=70" alt="甜点社成员在校园烘焙教室制作泡芙的场景" loading="lazy">
+        <figcaption>旧烘焙教室是《将校花灌成泡芙》最重要的空间，也是角色关系升温的起点。</figcaption>
+      </figure>
+    </div>
+    <div class="engage">
+      <button class="eng-btn" id="likeBtn" aria-pressed="false">👍 喜欢 <span id="likeCount">1268</span></button>
+      <button class="eng-btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+      <button class="eng-btn" id="copyBtn">🔗 复制链接</button>
+      <button class="eng-btn" id="shareBtn">📣 分享提示</button>
+    </div>
+  </section>
+
+  <section id="story" class="container">
+    <div class="section-head">
+      <h2>剧情看点：四个让人记住的瞬间</h2>
+      <p>不只靠甜度取胜，将校花灌成泡芙把青春校园甜宠故事写得有层次、有呼吸感。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=800&q=70" alt="校花第一次尝试挤奶油做出歪斜泡芙的剧情画面" loading="lazy">
+        <div class="card-body">
+          <h3>第一次失败的泡芙</h3>
+          <p>校花在甜点社的第一次合作就翻了车：奶油太稀、面糊塌陷，泡芙成了扁平的圆饼。这个略显狼狈的瞬间反而成为全剧最松弛的开场，让她从被仰望的位置走下来，变成会紧张、会懊恼的普通学生。</p>
+          <div class="card-meta"><span class="tag">成长</span><span>第2集</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="甜点社成员围坐讨论泡芙配方的校园日常" loading="lazy">
+        <div class="card-body">
+          <h3>夜间配方讨论会</h3>
+          <p>为了调整奶油比例，社团成员留在教室反复试做，直到走廊灯都亮了起来。将校花灌成泡芙在这里用大量生活细节铺陈关系变化，配方是线索，交流才是主线，几句话就把角色的信任感立住。</p>
+          <div class="card-meta"><span class="tag">日常</span><span>第7集</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=70" alt="校园市集上摆满手作甜点的摊位场景" loading="lazy">
+        <div class="card-body">
+          <h3>校园市集的甜点摊位</h3>
+          <p>社团第一次对外售卖甜点，队伍排到楼梯口。校花把“将校花灌成泡芙”这个玩笑式的招牌挂了上去，结果成了当天最好卖的摊位。剧集借这场市集讨论热度与真实喜好之间的距离。</p>
+          <div class="card-meta"><span class="tag">转折</span><span>第13集</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=800&q=70" alt="烤好的奶油泡芙整齐摆放在托盘上的温暖画面" loading="lazy">
+        <div class="card-body">
+          <h3>最后一批泡芙出炉</h3>
+          <p>临近毕业，社团决定用一批泡芙作为告别。将校花灌成泡芙在结尾没有渲染离别，而是让所有人安静地吃完甜点、收拾教室，用生活感替代煽情，把青春故事的余味留在镜头之外。</p>
+          <div class="card-meta"><span class="tag">收束</span><span>第24集</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="chars" class="container">
+    <div class="section-head">
+      <h2>人物档案：谁把校花变成了泡芙</h2>
+      <p>将校花灌成泡芙的角色塑造偏向群像，每个人都有独立的动机与生活纹理。</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="person">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=70" alt="将校花灌成泡芙主角校花的角色形象照" loading="lazy">
+        <div>
+          <h4>校花·林知夏</h4>
+          <p>成绩优异、被同学默认“完美”的女生，其实对烘焙一窍不通。她在甜点社里学会承认笨拙，也逐渐找回对生活的掌控感。</p>
+        </div>
+      </div>
+      <div class="person">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=70" alt="将校花灌成泡芙甜点社社长的角色形象照" loading="lazy">
+        <div>
+          <h4>社长·周洛</h4>
+          <p>安静、手艺扎实的甜点社社长。他不多话，却总能在关键时刻把配方调整到刚刚好，是整部剧里最稳定的温暖来源。</p>
+        </div>
+      </div>
+      <div class="person">
+        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=160&q=70" alt="将校花灌成泡芙社团好友的角色形象照" loading="lazy">
+        <div>
+          <h4>好友·苏念</h4>
+          <p>社团里的气氛担当，擅长把尴尬场面变成笑点。她是最早起哄“将校花灌成泡芙”的人，也是最早看出两人心思的人。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="episodes" class="container">
+    <div class="section-head">
+      <h2>分集速览与筛选</h2>
+      <p>按关键词快速找到你关心的剧情节点，也可以直接搜索集数或甜点主题。</p>
+    </div>
+    <div class="filter-bar" role="group" aria-label="分集标签筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="成长">成长</button>
+      <button class="chip" data-filter="日常">日常</button>
+      <button class="chip" data-filter="转折">转折</button>
+      <button class="chip" data-filter="收束">收束</button>
+      <div class="search-box">
+        <input type="search" id="epSearch" placeholder="搜索集数 / 甜点名" aria-label="搜索分集">
+        <button id="epSearchBtn">搜索</button>
+      </div>
+    </div>
+    <div class="grid grid-3" id="epList">
+      <article class="card" data-tag="成长" data-text="第2集 第一次失败的泡芙">
+        <div class="card-body">
+          <h3>第2集 · 第一次失败的泡芙</h3>
+          <p>校花加入甜点社，第一次动手就端出一盘塌陷的泡芙。将校花灌成泡芙用这场失败完成人物破冰，也埋下后续配方的伏笔。</p>
+          <div class="card-meta"><span class="tag">成长</span><span>甜点：原味泡芙</span></div>
+        </div>
+      </article>
+      <article class="card" data-tag="日常" data-text="第7集 夜间配方讨论会">
+        <div class="card-body">
+          <h3>第7集 · 夜间配方讨论会</h3>
+          <p>社团成员为奶油比例争论到深夜，校花第一次主动提出自己的看法。日常段落里，人物关系悄然推进。</p>
+          <div class="card-meta"><span class="tag">日常</span><span>甜点：香草奶油</span></div>
+        </div>
+      </article>
+      <article class="card" data-tag="转折" data-text="第13集 校园市集">
+        <div class="card-body">
+          <h3>第13集 · 校园市集的甜点摊位</h3>
+          <p>社团第一次对外售卖，招牌上写着“将校花灌成泡芙”。热闹背后，校花开始思考热度与热爱的区别。</p>
+          <div class="card-meta"><span class="tag">转折</span><span>甜点：焦糖泡芙</span></div>
+        </div>
+      </article>
+      <article class="card" data-tag="日常" data-text="第16集 雨天教室">
+        <div class="card-body">
+          <h3>第16集 · 雨天教室的舒芙蕾</h3>
+          <p>雨天打乱了校园活动，社员们临时改做舒芙蕾。安静的一集，把校花与周洛之间的默契推到台面上。</p>
+          <div class="card-meta"><span class="tag">日常</span><span>甜点：舒芙蕾</span></div>
+        </div>
+      </article>
+      <article class="card" data-tag="转折" data-text="第19集 配方被质疑">
+        <div class="card-body">
+          <h3>第19集 · 配方被质疑</h3>
+          <p>社团配方被同学质疑“只是借校花的热度”。将校花灌成泡芙在这里处理了关于关注与实力的讨论，角色选择用作品回应。</p>
+          <div class="card-meta"><span class="tag">转折</span><span>甜点：巧克力泡芙</span></div>
+        </div>
+      </article>
+      <article class="card" data-tag="收束" data-text="第24集 最后一批泡芙">
+        <div class="card-body">
+          <h3>第24集 · 最后一批泡芙出炉</h3>
+          <p>毕业前夕，社团安静地做完最后一批泡芙。没有煽情台词，只有烤箱的余温和收拾干净的桌面。</p>
+          <div class="card-meta"><span class="tag">收束</span><span>甜点：奶油泡芙</span></div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip">没有找到匹配的分集，换个关键词试试。</p>
+  </section>
+
+  <section id="behind" class="container">
+    <div class="section-head">
+      <h2>幕后花絮：把甜味拍得不腻</h2>
+      <p>从甜点道具到光影调度，将校花灌成泡芙的质感藏在很多不被注意的细节里。</p>
+    </div>
+    <div class="split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=70" alt="将校花灌成泡芙拍摄现场的甜点道具与烘焙工具" loading="lazy">
+        <figcaption>剧组为剧中的甜点专门搭建了可操作的烘焙台，多数出镜成品由演员亲手完成。</figcaption>
+      </figure>
+      <div class="text-block">
+        <p>为了让甜点镜头更真实，制作团队在校园旧楼里搭建了一个完整的烘焙空间：不锈钢操作台、旧式烤箱、写满配方的白板，连面粉袋的折痕都做了处理。导演在采访中提到，希望观众能闻到画面里的黄油味，因此镜头常常停在打蛋器、裱花袋和刚出炉的泡芙上。</p>
+        <p>演员们也接受了集中烘焙训练。校花的扮演者从不会打发奶油练到能稳定挤出一整盘泡芙，这个过程被剪进了片尾花絮。正因为这些准备，将校花灌成泡芙在处理食物镜头时才显得从容，甜点不再是道具，而像角色生活的一部分。</p>
+        <div class="quote">“我们不想把青春拍成糖水，而是想让它像一份做成功的泡芙——外壳要脆，里面要软，甜味刚刚好。”——主创访谈摘录</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="container">
+    <div class="section-head">
+      <h2>常见问答</h2>
+      <p>关于《将校花灌成泡芙》的观看与剧情疑问，这里集中解答。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">《将校花灌成泡芙》是什么类型的作品？<span class="ind">＋</span></button>
+        <div class="faq-a"><p>它是一部校园青春甜宠短剧，以甜点社为背景展开人物关系。整体基调温暖轻快，属于面向学生与年轻观众的甜文短剧类型，同时包含成长与自我确认的叙事线。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么剧名要用“泡芙”这个意象？<span class="ind">＋</span></button>
+        <div class="faq-a"><p>泡芙的外壳酥脆、内里柔软，需要注入奶油才完整，这与剧中人物从疏离到彼此托住的过程形成对应。将校花灌成泡芙并非字面意思，而是一种关于被治愈、被接住的表达。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">剧中的甜点真的能吃吗？<span class="ind">＋</span></button>
+        <div class="faq-a"><p>多数出镜甜点由演员在烘焙训练后亲手完成，剧组也准备了可食用的替代品用于特写。为保障拍摄效率，部分远景使用了道具，但主要成品都是真实烘焙的。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">适合和朋友一起观看吗？<span class="ind">＋</span></button>
+        <div class="faq-a"><p>非常适合。每集篇幅轻短，节奏温和，适合作为校园甜文短剧的入门作品。剧中对友情与合作的处理也很自然，讨论空间充足。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">有没有续作或番外的计划？<span class="ind">＋</span></button>
+        <div class="faq-a"><p>目前公开的信息以正片为主，主创表示会视观众反馈考虑番外。若有新的校园甜点企划，泡芙剧场会第一时间在专题页更新。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="more" class="container">
+    <div class="section-head">
+      <h2>延伸阅读：甜点与青春的另一种写法</h2>
+      <p>将校花灌成泡芙之外，泡芙剧场还收录了同类型校园青春内容的观察与笔记。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="card-body">
+          <h3>当校园甜宠故事开始讲手艺</h3>
+          <p>从甜点到手工、从烘焙到摄影，越来越多青春作品把“技能”作为叙事核心。人物不再只靠台词建立关系，而是在共同完成一件事的过程中被看见。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>甜度控制：轻甜叙事怎么拍</h3>
+          <p>轻甜并不等于无冲突，而是把冲突放在生活尺度里处理。将校花灌成泡芙用配方失败、摊位竞争等小事推动人物变化，避免过度戏剧化。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>群像写作里的“校花”想象</h3>
+          <p>校花角色常被写成被仰望的对象，但真正动人的版本往往来自她的笨拙时刻。当角色愿意承认不会，观众才真正愿意靠近。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>泡芙剧场</h3>
+      <p>专注校园青春甜宠故事的策划与内容整理，记录轻甜、温暖、有生活感的青春影像。本页围绕将校花灌成泡芙展开剧情与幕后介绍。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#intro">剧集简介</a></li>
+        <li><a href="#story">剧情看点</a></li>
+        <li><a href="#chars">人物档案</a></li>
+        <li><a href="#episodes">分集速览</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>关键词</h3>
+      <ul>
+        <li>校园甜文短剧</li>
+        <li>青春甜宠故事</li>
+        <li>将校花灌成泡芙</li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">© 2026 泡芙剧场 · 本页内容为品牌专题介绍，图片来自第三方图库。</div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  // 点赞
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  var baseLike=1268;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeCount.textContent=baseLike+(liked?1:0);
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    showToast(liked?'已加入喜欢，感谢支持':'已取消喜欢');
+  });
+
+  // 收藏
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('on',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'★ 已收藏':'☆ 收藏';
+    showToast(faved?'已收藏本专题':'已取消收藏');
+  });
+
+  // 复制链接
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('页面链接已复制');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done,function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 分享提示
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    showToast('点击浏览器分享按钮，把甜度传给朋友');
+  });
+
+  // 标签筛选 + 搜索
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#epList .card');
+  var emptyTip=document.getElementById('emptyTip');
+  var searchInput=document.getElementById('epSearch');
+  var searchBtn=document.getElementById('epSearchBtn');
+  var currentFilter='all';
+  var currentText='';
+
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(card){
+      var tagMatch=currentFilter==='all'||card.dataset.tag===currentFilter;
+      var textMatch=!currentText||card.dataset.text.indexOf(currentText)>-1||card.textContent.indexOf(currentText)>-1;
+      var show=tagMatch&&textMatch;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible===0?'block':'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    currentText=searchInput.value.trim();
+    applyFilter();
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('input',doSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();doSearch();}
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0';
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
